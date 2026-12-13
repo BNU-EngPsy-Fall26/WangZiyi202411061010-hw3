@@ -1,12 +1,10 @@
-> 公开链接（GitHub Pages）：待部署后填写实际访问地址。
+> 在线体验：[CogSpace](https://bnu-engpsy-fall26.github.io/WangZiyi202411061010-hw3/)
 
 # CogSpace | 工程心理学学习智能体
 
 项目码：`DRQQV4` · W08 空间认知与态势感知
 
 CogSpace 将课程知识、交互式空间认知实验与工程设计分析组织为一个学习环境。面向具有认知心理学基础的本科生，重点支持三个任务：理解课程理论、体验并分析空间行为、将理论转化为可检验的设计方案。
-
-![CogSpace 首页](docs/figures/home.webp)
 
 ## 1. 定义（DEFINE）
 
